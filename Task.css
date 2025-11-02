@@ -1,0 +1,49 @@
+body {
+    background-color: whitesmoke;
+    text-align: center;
+    text-emphasis-color: rgba(255, 94, 0, 0.847);
+}
+/* Now to add spacing */
+
+input[type="text"]{
+    margin: 10px 0;
+    /*display:block;   forces each new text box to start from a new line without it can also run properly but sometimes can make problem*/
+}
+
+
+#inProgress{
+    background-color: aqua;
+    border-radius: 10px;
+    flex-wrap: nowrap;
+    height: 300px;
+    width: 30%;
+    margin-left: 5%;
+    box-shadow: 10px 10px;
+}
+#toDo{
+    background-color: #fff8e7;
+    border-radius: 10px;
+    height: 300px;
+    width: 30%;
+    box-shadow: 10px 10px;
+}
+
+.container{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding: 105px;
+    
+}
+#Done{
+    background-color: aquamarine;
+    border-radius: 10px;
+    height: 300px;
+    width: 30%;
+    margin-left: 5%;
+    box-shadow: 10px 10px;
+}
+
+#H1{
+    color: black;
+}

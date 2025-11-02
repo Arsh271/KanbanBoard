@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Kanban Board</title>
+    <link rel="stylesheet" href="Task.css">
+</head>
+<body>
+    <h1 id="H1" >TASK MANAGER</h1>
+
+    
+    <input type="text" id="inputTask" placeholder="Enter your task here">
+    <button id="button" onclick="addTask()">add task</button>
+    
+    
+<div class="container">
+    <div class="column" id="toDo" ondragover="handleDragOver(event)" ondrop="handleDrop(event)">
+        <h2>To Do</h2>
+
+    </div>
+
+    <div class="column" id="inProgress" ondragover="handleDragOver(event)" ondrop="handleDrop(event)">
+        <h2>Task In Progress</h2>
+    </div>
+
+    <div class="column" id="Done" ondragover="handleDragOver(event)"  ondrop="handleDrop(event)">
+        <h2>Tasks Done</h2>
+    </div>
+   
+    
+
+</div>
+
+
+
+
+
+
+<script src="Task.js"></script>
+</body>
+</html>
