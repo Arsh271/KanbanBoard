@@ -1,17 +1,17 @@
-body {
+/* body {
     background-color: whitesmoke;
     text-align: center;
     text-emphasis-color: rgba(255, 94, 0, 0.847);
-}
+} */
 /* Now to add spacing */
 
-input[type="text"]{
-    margin: 10px 0;
+/* input[type="text"]{
+    margin: 10px 0; */
     /*display:block;   forces each new text box to start from a new line without it can also run properly but sometimes can make problem*/
-}
+/* } */
 
 
-#inProgress{
+/* #inProgress{
     background-color: aqua;
     border-radius: 10px;
     flex-wrap: nowrap;
@@ -46,4 +46,109 @@ input[type="text"]{
 
 #H1{
     color: black;
+} */
+
+
+/* Basic Page Styling */
+body {
+    background: linear-gradient(135deg, #f9fafb, #e3f2fd);
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Heading */
+#H1 {
+    color: #222;
+    font-size: 2.2rem;
+    letter-spacing: 1px;
+    margin-top: 40px;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+
+/* Input Box */
+input[type="text"] {
+    margin: 10px 0;
+    padding: 10px;
+    width: 250px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+/* Container for columns */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 80px;
+    flex-wrap: wrap;
+}
+
+/* Common Box Style */
+#toDo, #inProgress, #Done {
+    border-radius: 15px;
+    height: 350px;
+    width: 28%;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    padding: 15px;
+    overflow-y: auto;
+}
+
+/* Individual Column Colors */
+#toDo {
+    background: linear-gradient(145deg, #fff8e7, #ffefd5);
+}
+
+#inProgress {
+    background: linear-gradient(145deg, #a0e7e5, #b4f8c8);
+}
+
+#Done {
+    background: linear-gradient(145deg, #b9fbc0, #a3f7bf);
+}
+
+/* Hover Effect for Columns */
+#toDo:hover, #inProgress:hover, #Done:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Task Styling (optional for inner tasks) */
+.task {
+    background: white;
+    border-radius: 10px;
+    margin: 8px 0;
+    padding: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+}
+
+.task:hover {
+    transform: scale(1.03);
+}
+
+/* Scrollbar for Columns */
+#toDo::-webkit-scrollbar,
+#inProgress::-webkit-scrollbar,
+#Done::-webkit-scrollbar {
+    width: 8px;
+}
+
+#toDo::-webkit-scrollbar-thumb,
+#inProgress::-webkit-scrollbar-thumb,
+#Done::-webkit-scrollbar-thumb {
+    background-color: rgba(0,0,0,0.2);
+    border-radius: 4px;
 }
